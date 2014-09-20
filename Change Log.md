@@ -8,3 +8,8 @@ Change Log
 >2.提供基于servlet架构的微信开发模板，API与springmvc模板完全一致，架构差别无感知<br>
 >3.本框架暂时只会自带基于最主流的springmvc以及servlet架构的开发模板，其余架构可以通过继承WeixinSupport类来自己扩展，API也几乎一致，可以参考WeixinServletSupport类的实现<br>
 >4.提供一套更细化的消息处理机制，使用者可以通过实现MessageHandle以及EventHandle接口，细化处理一些具体业务上的消息，降低代码耦合<br>
+
+#v1.1.1
+>1.修复v1.1的BUG，优化性能
+>2.完善注释，更加方便阅读理解
+>3.不再仅支持spring4.x版本，完美兼容spring3.x
