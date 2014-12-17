@@ -1,5 +1,8 @@
 Change Log
 ========
+#v1.2.6
+>1.支持微信消息安全模式<br>
+
 #v1.2.5
 >1.修复MediaAPI中依赖spring框架工具类BUG<br>
 >2.重构自定义Handle接口，使用更加方便<br>
