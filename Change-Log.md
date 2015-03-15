@@ -3,6 +3,7 @@ Change Log
 #v1.2.10
 >1.添加服务器相关辅助功能接口API——SystemAPI，提供获取微信服务器IP地址、长链接换成短链接功能<br>
 >2.升级httpcomponents版本到最新版<br>
+
 #v1.2.9
 >1.添加js-sdk支持——JsAPI，自动刷新js-ticket，提供生成签名方法，感谢daxiaoming贡献的代码<br>
 >2.添加微信数据统计接口API支持——DataCubeAPI，提供官方给出的用户分析接口、图文分析接口、消息分析接口、接口分析接口API<br>
