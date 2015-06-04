@@ -1,6 +1,15 @@
 Change Log
 ========
 
+#v1.3.2
+>1.重构token刷新机制，充分利用微信token提供的机制，不再出现超时刷新等问题<br>
+>2.新增MaterialAPI，提供素材管理相关功能<br>
+>3.修复jsTicket刷新异常的BUG<br>
+>4.获取用户信息同时可以获取用户所属分组ID<br>
+>5.添加新增的微信接口全局返回码<br>
+>6.提供ApiConfigChangeHandle接口，用于监控微信token以及jsTicket的变化，并实时通知调用者，使用jdk自带观察者模式实现<br>
+>7.补充注释，加入更全的测试用例<br>
+
 #v1.3.1
 >1.修复不能正常处理事件信息BUG<br>
 
