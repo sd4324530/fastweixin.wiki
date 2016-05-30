@@ -3,7 +3,7 @@ Change Log
 #v1.3.10
 >1.调整TagAPI位置<br>
 >2.修复测试菜单(trymatch)接口bug<br>
->4.更新fastjson版本到1.2.12<br>
+>3.更新fastjson版本到1.2.12<br>
 
 #v1.3.9
 >1.新增标签相关接口TagAPI<br>
