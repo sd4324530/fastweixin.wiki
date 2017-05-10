@@ -1,6 +1,6 @@
 Change Log
 ========
-#v1.3.15
+# v1.3.15
 >1.修复“获取已添加至帐号下所有模板列表”API中json转换的错误<br>
 >2.topcolor已经Deprecated了，在sendTemplateMsg的时候去掉requireNonNull 的检验<br>
 >3.增加获得永久素材的信息的api、只获取信息、不进行下载<br>
