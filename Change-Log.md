@@ -1,5 +1,11 @@
 Change Log
 ========
+#v1.3.15
+>1.修复“获取已添加至帐号下所有模板列表”API中json转换的错误<br>
+>2.topcolor已经Deprecated了，在sendTemplateMsg的时候去掉requireNonNull 的检验<br>
+>3.增加获得永久素材的信息的api、只获取信息、不进行下载<br>
+>4.转发到客服平台可不指定客服账号<br>
+
 #v1.3.14
 >1.模板消息报文同步为官方文档报文格式，多余字段设为过期，并会在之后的版本中删除<br>
 >2.修复企业号接收被动响应消息AgentId丢失BUG<br>
